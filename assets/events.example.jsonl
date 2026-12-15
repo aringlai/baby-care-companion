@@ -1,0 +1,9 @@
+{"ts":"2026-12-15T06:30:00+08:00","type":"feed","method":"breast","duration_min":18,"side":"L","raw":"早上6点半喂了左边18分钟"}
+{"ts":"2026-12-15T09:30:00+08:00","type":"feed","method":"formula","amount_ml":120,"raw":"刚喝了120ml奶"}
+{"ts":"2026-12-15T11:00:00+08:00","type":"sleep","start":"2026-12-15T11:00:00+08:00","end":"2026-12-15T13:20:00+08:00","duration_min":140,"quality":"good","raw":"11点睡到1点20，睡得挺好"}
+{"ts":"2026-12-15T13:25:00+08:00","type":"diaper","kind":"both","color":"yellow","texture":"soft","raw":"换了尿布，有臭臭，黄色软便"}
+{"ts":"2026-12-15T15:00:00+08:00","type":"temp","celsius":37.2,"method":"axial","raw":"量了体温37.2"}
+{"ts":"2026-12-15T15:10:00+08:00","type":"med","name":"维生素D滴剂","dose":1,"unit":"滴","raw":"喂了一滴维D"}
+{"ts":"2026-12-15T16:00:00+08:00","type":"growth","weight_kg":6.2,"height_cm":63,"head_cm":41,"raw":"体检 6.2kg 63cm 头围41"}
+{"ts":"2026-12-15T16:30:00+08:00","type":"vaccine","name":"乙肝疫苗第二针","dose":1,"site":"左上臂","raw":"今天打了乙肝第二针"}
+{"ts":"2026-12-15T17:00:00+08:00","type":"note","text":"今天晒了太阳，心情好","raw":"记录一下今天状态不错"}

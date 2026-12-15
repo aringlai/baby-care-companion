@@ -1,0 +1,13 @@
+# 测试文件（不提交）
+tests/
+*.test.md
+test-results/
+
+# 蒸馏临时抽取物（页图/脚本），非 skill 资产
+_tmp_*
+.tmp_*
+
+# 家庭隐私数据（运行时生成，绝不提交）
+data/profile.md
+data/events.jsonl
+
